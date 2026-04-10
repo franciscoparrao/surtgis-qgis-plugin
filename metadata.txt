@@ -1,0 +1,17 @@
+[general]
+name=SurtGIS Processing Provider
+qgisMinimumVersion=3.28
+description=High-performance geospatial analysis powered by SurtGIS (Rust). 80+ algorithms for terrain, hydrology, imagery, and landscape analysis — 2-20x faster than GDAL/SAGA.
+version=0.6.0
+author=Francisco Parra
+email=francisco.parra@surtgis.org
+about=SurtGIS is a high-performance geospatial analysis library written in Rust. This plugin exposes its 80+ algorithms (terrain analysis, hydrology, spectral indices, morphology, landscape metrics) as QGIS Processing tools. Requires the `surtgis` CLI binary installed (cargo install surtgis or download from GitHub).
+tracker=https://github.com/franciscoparrao/surtgis-qgis-plugin/issues
+repository=https://github.com/franciscoparrao/surtgis-qgis-plugin
+tags=analysis,dem,terrain,hydrology,raster,processing,rust,performance
+homepage=https://github.com/franciscoparrao/surtgis
+category=Analysis
+icon=icon.png
+experimental=True
+deprecated=False
+hasProcessingProvider=yes
